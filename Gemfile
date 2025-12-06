@@ -58,7 +58,7 @@ gem "aws-sdk-mediaconvert", "~> 1.130"
 
 # Background Jobs
 gem "sidekiq", "~> 7.2"
-gem "sidekiq-cron", "~> 1.12"
+gem "sidekiq-cron", "~> 2.3"
 
 # Utilities
 gem "friendly_id", "~> 5.5"
