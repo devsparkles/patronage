@@ -49,7 +49,7 @@ gem "inertia_rails", "~> 3.1"
 gem "vite_rails", "~> 3.0"
 
 # Payments
-gem "stripe", "~> 12.0"
+gem "stripe", "~> 18.0"
 gem "pay", "~> 7.0"
 
 # File Storage
