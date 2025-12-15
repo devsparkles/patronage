@@ -50,7 +50,7 @@ gem "vite_rails", "~> 3.0"
 
 # Payments
 gem "stripe", "~> 12.0"
-gem "pay", "~> 7.0"
+gem "pay", "~> 11.4"
 
 # File Storage
 gem "aws-sdk-s3", "~> 1.150"
