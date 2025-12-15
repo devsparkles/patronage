@@ -63,7 +63,7 @@ gem "sidekiq-cron", "~> 1.12"
 # Utilities
 gem "friendly_id", "~> 5.5"
 gem "kaminari", "~> 1.2"
-gem "money-rails", "~> 1.15"
+gem "money-rails", "~> 2.0"
 gem "flag_shih_tzu", "~> 0.3"
 gem "aasm", "~> 5.5"
 
