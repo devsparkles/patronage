@@ -57,7 +57,7 @@ gem "aws-sdk-s3", "~> 1.150"
 gem "aws-sdk-mediaconvert", "~> 1.130"
 
 # Background Jobs
-gem "sidekiq", "~> 7.2"
+gem "sidekiq", "~> 8.1"
 gem "sidekiq-cron", "~> 1.12"
 
 # Utilities
