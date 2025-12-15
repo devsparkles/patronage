@@ -45,7 +45,7 @@ gem "devise", "~> 4.9"
 gem "pundit", "~> 2.3"
 
 # Frontend (React + Inertia.js)
-gem "inertia_rails", "~> 3.1"
+gem "inertia_rails", "~> 3.15"
 gem "vite_rails", "~> 3.0"
 
 # Payments
