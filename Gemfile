@@ -54,7 +54,7 @@ gem "pay", "~> 7.0"
 
 # File Storage
 gem "aws-sdk-s3", "~> 1.150"
-gem "aws-sdk-mediaconvert", "~> 1.130"
+gem "aws-sdk-mediaconvert", "~> 1.175"
 
 # Background Jobs
 gem "sidekiq", "~> 7.2"
